@@ -1,7 +1,7 @@
 # Office Attendance Tracker
 
 ## Project Overview
-A .NET 8 application that automatically tracks office attendance by detecting presence on configured office networks (CIDR matching). Two deployment modes: Windows Desktop app (system tray) and Windows Service.
+A .NET 10 application that automatically tracks office attendance by detecting presence on configured office networks (CIDR matching). Two deployment modes: Windows Desktop app (system tray) and Windows Service.
 
 ## Architecture
 - **Core** — Domain logic, shared models (`AttendanceService`, `AppSettings`, `AttendanceRecord`, `ComplianceStatus`, file stores, network detection)
@@ -18,7 +18,7 @@ A .NET 8 application that automatically tracks office attendance by detecting pr
 - File stores support CSV and JSON formats with atomic write patterns
 
 ## Coding Standards
-- Target .NET 8, use C# 12 features where appropriate
+- Target .NET 10, use C# 14 features where appropriate
 - PascalCase for public members, camelCase with underscore for private fields
 - Use collection expressions `[]` for empty collections
 - Prefer `var` when type is obvious

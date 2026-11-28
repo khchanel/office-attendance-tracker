@@ -1,4 +1,4 @@
-﻿# Office Attendance Tracker
+# Office Attendance Tracker
 
 [![Github Release](https://img.shields.io/github/v/release/khchanel/office-attendance-tracker?style=flat)](https://github.com/khchanel/office-attendance-tracker/releases)
 [![build](https://github.com/khchanel/office-attendance-tracker/actions/workflows/dotnet.yml/badge.svg)](https://github.com/khchanel/office-attendance-tracker/actions/workflows/dotnet.yml)
@@ -36,6 +36,8 @@ Review monthly target progress, explore the attendance calendar, and filter dail
 
 ## Building from Source
 
+Install the [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) to build the solution.
+
 ```bash
 # Build all projects
 dotnet build
@@ -51,9 +53,8 @@ dotnet publish OfficeAttendanceTracker.Service -c Release -o ./publish/service
 ## Quick Start
 
 ### Prerequisites
-- .NET 8 Runtime
-- Windows OS
-- Unix-like OS (Service mode only)
+- Desktop App requires Windows and the .NET 10 Desktop Runtime.
+- Service requires the .NET 10 Runtime and runs on Windows or a supported Unix-like OS.
 
 ### Desktop App (Recommended)
 
