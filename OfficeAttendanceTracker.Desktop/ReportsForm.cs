@@ -1,3 +1,4 @@
+using System.ComponentModel;
 using OfficeAttendanceTracker.Core;
 
 namespace OfficeAttendanceTracker.Desktop;
@@ -431,7 +432,7 @@ public sealed class ReportsForm : Form
             var status = Status(date);
             if (_filter.SelectedIndex > 0 && status != _filter.Text)
                 continue;
-            var index = _records.Rows.Add(date.ToString("dd MMM yyyy"), date.ToString("ddd"), status, FormatOfficeHours(date));
+            var index = _records.Rows.Add(date.ToString("dd MMM yyyy"), date.ToString("ddd"), status, FormatOfficeHours(date) ?? string.Empty);
             _records.Rows[index].Tag = date;
             _records.Rows[index].DefaultCellStyle.BackColor = StatusColor(status);
         }
@@ -505,6 +506,7 @@ public sealed class ReportsForm : Form
             BackColor = Color.FromArgb(228, 231, 236);
         }
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int Value
         {
             get => _value;

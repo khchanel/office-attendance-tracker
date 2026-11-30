@@ -24,7 +24,7 @@
 
 ## Project Overview
 
-This is a .NET 8 application that automatically tracks office attendance by detecting presence on configured office networks. The solution supports two deployment modes: a Windows Desktop application with GUI and a Windows Service for background operation.
+This is a .NET 10 application that automatically tracks office attendance by detecting presence on configured office networks. The solution supports two deployment modes: a Windows Desktop application with GUI and a Windows Service for background operation.
 
 ## Architecture Principles
 
@@ -43,8 +43,8 @@ This is a .NET 8 application that automatically tracks office attendance by dete
 ## Coding Standards
 
 ### C# Conventions
-- Use C# 12 features where appropriate
-- Target .NET 8
+- Use C# 14 features where appropriate
+- Target .NET 10
 - Follow standard .NET naming conventions (PascalCase for public members, camelCase with underscore for private fields)
 - Use collection expressions `[]` for empty collections
 - Prefer `var` for local variables when type is obvious
